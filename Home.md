@@ -1,4 +1,6 @@
-Welcome to the AventurerosAlTren wiki!
+Welcome to the Aventureros Al Tren wiki!
+
+Proyecto realizado por: Sebastían Serna Madrid y Diego Alejandro Vélez Velásquez
 
 # **Orden pensado para ver los documentos:**
 
