@@ -1,4 +1,4 @@
-# **Welcome to the AventurerosAlTren wiki!**
+# **¡Bienvenidos a la wiki de Aventureros Al Tren!**
 
 ### Bienvenidos a la página de nuestro proyecto Ticket To Ride! (Aventureros al Tren).
 
